@@ -206,4 +206,5 @@ terminate:
 %include "mario\render.asm"
 %include "mario\player.asm"
 %include "mario\enemies.asm"
+%include "mario\map.asm"
 %include "mario\data.asm"
