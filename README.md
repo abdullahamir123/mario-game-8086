@@ -11,6 +11,7 @@ A Super Mario clone written from scratch in 16-bit x86 NASM assembly for MS-DOS,
 - Custom `INT 09h` keyboard handler for simultaneous key presses
 - Double-buffered VGA rendering locked to 70 Hz vertical retrace
 - Title screen, HUD (`COINS`, `SCORE`, `LIVES`), pause menu, game over, and flagpole win sequence
+- Non-blocking PC speaker background music and sound effects (sound.asm)
 
 ## Controls
 
@@ -31,9 +32,11 @@ A Super Mario clone written from scratch in 16-bit x86 NASM assembly for MS-DOS,
 ├── mario.asm          # Entry point (.COM), DOS memory setup, INT 09h handler, main game loop
 └── mario/
     ├── ui.asm         # HUD, sky fill, menus (start, pause, game over, win), 1x/2x text rendering
+    ├── sound.asm      # Non-blocking PC speaker BGM and sound effects engine
     ├── render.asm     # Backbuffer blitting, VSync, RLE asset renderer, tilemap, camera, flagpole
     ├── player.asm     # Input handling, sub-pixel physics, gravity, tile & ?-block collisions
     ├── enemies.asm    # Enemy patrol, Goomba/Koopa state machine, stomp & shell collisions
+    ├── map.asm        # Level layout data (worldMap and initialworldMap)
     └── data.asm       # Game state, level map (worldMap / initialworldMap), RLE sprite/tile data
 ```
 
